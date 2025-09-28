@@ -1,0 +1,120 @@
+{
+  "summary": {
+    "headline": "E-commerce Design Analysis Complete",
+    "top_recommendations": [
+      "Improve mobile responsiveness for better user experience",
+      "Enhance color contrast for accessibility compliance",
+      "Streamline checkout process to reduce cart abandonment"
+    ]
+  },
+  "agent_outputs": {
+    "visual": {
+      "recommendations": [
+        "Increase color contrast ratio to meet WCAG AA standards",
+        "Use consistent spacing throughout the design (8px grid system)",
+        "Consider a more modern color palette with better accessibility"
+      ],
+      "score": 7,
+      "details": "The design has good visual hierarchy but needs improvement in accessibility and consistency. The current color scheme works well but could benefit from higher contrast ratios."
+    },
+    "ux": {
+      "recommendations": [
+        "Simplify the navigation structure to reduce cognitive load",
+        "Add clear call-to-action buttons with better visual prominence",
+        "Improve form usability with better error handling and validation"
+      ],
+      "score": 6,
+      "details": "User experience could be enhanced with better information architecture and clearer user flows. The current navigation is functional but could be more intuitive."
+    },
+    "accessibility": {
+      "recommendations": [
+        "Add alt text to all images for screen reader compatibility",
+        "Ensure keyboard navigation works properly throughout the site",
+        "Use semantic HTML elements for better structure",
+        "Implement focus indicators for keyboard users"
+      ],
+      "score": 5,
+      "details": "Accessibility needs significant improvement to meet modern standards. Many elements lack proper ARIA labels and keyboard navigation support."
+    },
+    "market": {
+      "recommendations": [
+        "Research competitor pricing strategies and positioning",
+        "Identify unique value propositions to differentiate from competitors",
+        "Consider market positioning and target audience alignment",
+        "Analyze current market trends in e-commerce design"
+      ],
+      "score": 8,
+      "details": "Good market potential with room for differentiation. The current design aligns well with market expectations but could benefit from unique positioning elements."
+    }
+  },
+  "prioritization": {
+    "Quick Wins": [
+      {
+        "recommendation": "Add alt text to product images",
+        "impact": 4,
+        "effort": 1
+      },
+      {
+        "recommendation": "Increase button sizes for better touch targets",
+        "impact": 3,
+        "effort": 2
+      },
+      {
+        "recommendation": "Add loading states for better user feedback",
+        "impact": 3,
+        "effort": 2
+      }
+    ],
+    "Major Projects": [
+      {
+        "recommendation": "Redesign navigation structure",
+        "impact": 8,
+        "effort": 7
+      },
+      {
+        "recommendation": "Implement responsive design system",
+        "impact": 9,
+        "effort": 8
+      },
+      {
+        "recommendation": "Redesign checkout flow",
+        "impact": 8,
+        "effort": 6
+      }
+    ],
+    "Fill-ins": [
+      {
+        "recommendation": "Add micro-animations for better engagement",
+        "impact": 3,
+        "effort": 4
+      },
+      {
+        "recommendation": "Improve typography hierarchy",
+        "impact": 4,
+        "effort": 3
+      },
+      {
+        "recommendation": "Add hover effects for interactive elements",
+        "impact": 3,
+        "effort": 3
+      }
+    ],
+    "Thankless Tasks": [
+      {
+        "recommendation": "Update documentation and style guide",
+        "impact": 2,
+        "effort": 3
+      },
+      {
+        "recommendation": "Code refactoring for better maintainability",
+        "impact": 3,
+        "effort": 5
+      },
+      {
+        "recommendation": "Performance optimization",
+        "impact": 4,
+        "effort": 4
+      }
+    ]
+  }
+}
